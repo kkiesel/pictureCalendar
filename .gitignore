@@ -2,5 +2,8 @@
 
 *.png
 *.jpg
+*.jpeg
+*.JPG
+
 *.pdf
 *.tex
